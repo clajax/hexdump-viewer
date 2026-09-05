@@ -1,0 +1,17 @@
+[package]
+name = "hexdump-viewer"
+version = "0.1.0"
+edition = "2021"
+authors = ["clajax"]
+description = "Print a hex dump with offsets and an ASCII gutter."
+license = "MIT"
+
+[lib]
+name = "hexdump_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hexd"
+path = "src/main.rs"
+
+[dependencies]
